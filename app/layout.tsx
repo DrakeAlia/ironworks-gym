@@ -4,6 +4,7 @@ import "./globals.css";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import BackToTop from "@/components/BackToTop";
+import { GoogleTagManager } from "@next/third-parties/google";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -67,6 +68,7 @@ export default function RootLayout({
 
   return (
     <html lang="en" className="dark scroll-smooth">
+      <GoogleTagManager gtmId="GTM-KJF3GZ5S" />
       <head>
         <script
           type="application/ld+json"
