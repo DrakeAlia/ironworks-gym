@@ -29,34 +29,34 @@ type PageProps = {
 export default function Membership(_props: PageProps) {
   const monthToMonthPlan = {
     title: "Month-to-Month",
-    price: "$64.99/mo",
+    price: "$74.99/mo",
     subtitle: "No Contract",
     bullets: [
       "Activation fee: $24.99",
-      "Family add-on: $54.99/person",
-      "Plus Washington State sales tax @ 10.3%",
+      "Family add-on: $64.99/person",
+      "Plus Washington State sales tax @ 10.41%",
     ],
   };
 
   const fiveMonthPlan = {
     title: "Monthly (6-Month Agreement)",
-    price: "$56.99/mo",
+    price: "$64.99/mo",
     subtitle: "6-Month Commitment",
     bullets: [
       "No activation fee with 6-month agreement",
-      "Family add-on: $46.99/person",
-      "Plus Washington State sales tax @ 10.3%",
+      "Family add-on: $54.99/person",
+      "Plus Washington State sales tax @ 10.41%",
     ],
   };
 
   const termMemberships = [
     { label: "1 Day", price: "$20.00" },
-    { label: "1 Year", price: "$499.00" },
+    { label: "1 Year", price: "$599.00" },
   ];
 
   const termNotes = [
-    "Annual renewal rate: $449.00",
-    "Plus Washington State sales tax @ 10.3%",
+    "Annual renewal rate: $549.00",
+    "Plus Washington State sales tax @ 10.41%",
   ];
 
   const policies = [
@@ -64,14 +64,14 @@ export default function Membership(_props: PageProps) {
       title: "Membership Pause Policy",
       content: [
         "Month-to-Month memberships can be paused for a maximum of two months and only once per membership.",
-        "1-year term memberships can be paused for at least two months.",
+        "1-Year term memberships can be paused once per year for up to 2 months.",
         "Monthly memberships can be paused after the agreement term is complete.",
       ],
     },
     {
       title: "Cancellation Policy",
       content: [
-        "Month-to-Month memberships must be cancelled 7 days prior to the billing date.",
+        "Month-to-Month memberships must be cancelled at least 7 days prior to the billing date.",
         "Monthly memberships must be cancelled before the 20th of the current month.",
       ],
     },
